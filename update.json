@@ -1,1 +1,6 @@
-
+{
+  "version": "1.0.0",
+  "download_url": "",
+  "release_notes": "Primeira versão do Eclipse Launcher",
+  "mandatory": false
+}
